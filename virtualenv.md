@@ -6,7 +6,7 @@
 
 ставим необходимые пакеты
 
-    pip install pyramid pyramid_tm pyramid-debugtoolbar zope.sqlalchemy phpserialize jsonpickle demjson requests
+    pip install pyramid pyramid_tm pyramid-debugtoolbar zope.sqlalchemy phpserialize jsonpickle demjson requests bs4
 
 копируем недостающие пакеты
 
@@ -16,3 +16,11 @@
 
     git clone git@github.com:InformaticsMskRu/informatics-mccme-ru.git dev
     cd dev/
+
+заводим файлик с конфигурацией пакета (копируем из какого-нибудь существующего инстанса, меняем порт) (для souce_tree берем другой ini)
+    development.ini
+
+запускаем сервер
+    pserve -v development.ini
+
+заходим через браузер  на informatics.msk.ru:порт
