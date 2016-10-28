@@ -24,6 +24,9 @@
     git clone git@github.com:InformaticsMskRu/informatics-mccme-ru.git dev
     cd dev/
 
+
+копируем /var/pynformatics3_skorja/dev/development.ini в локальную папку /dev
+
 заводим файлик с конфигурацией пакета (копируем из какого-нибудь существующего инстанса, меняем порт) (для souce_tree берем другой ini)
 
     development.ini
