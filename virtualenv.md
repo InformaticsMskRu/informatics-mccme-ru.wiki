@@ -9,9 +9,13 @@
     pip install pyramid pyramid_tm pyramid-debugtoolbar zope.sqlalchemy phpserialize jsonpickle demjson requests bs4
 
 Ставим python-dev, libmysqlclient-dev, cyton, oursql
+
     sudo apt-get install python-dev
+
     sudo apt-get install libmysqlclient-dev
+
     pip install cython
+
     pip install oursql
 
 
