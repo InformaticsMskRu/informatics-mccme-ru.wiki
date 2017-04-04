@@ -1,4 +1,4 @@
-* * *
+    
 ejudge-control --help
 
 -nu       skip start of ej-users
@@ -11,4 +11,4 @@ ejudge-control --help
 ssh root@85.25.93.96 - второй сервер
 ssh root@62.138.0.211 -p 2223 4 5 6 - ej-super-run
 ssh root@62.138.0.211 -p 2222 - ej-compile
-* * *
+    
