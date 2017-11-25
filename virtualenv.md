@@ -16,7 +16,7 @@
 
     pip install cython
 
-    pip install oursql
+    pip install https://launchpad.net/oursql/py3k/py3k-0.9.4/+download/oursql-0.9.4.zip
 
 
 скачиваем реп
