@@ -22,6 +22,13 @@ pserve -v development.ini
 ```
 Опционально `pserve` можно передать флаг `--reload`.
 
+Запуск всех тестов, одного файла с тестами, одного теста:
+```bash
+python testutils.py
+python testutils.py tests.unit.model.statement.set_settings.tests
+python testutils.py tests.unit.model.statement.set_settings.tests.TestModel_statement_set_settings.test_simple
+```
+
 ### Фронтенд
 Файлы фронтенда лежат в каталоге `pynformatics/frontend`. В нем нужно выполнить команду:
 ```bash
