@@ -26,7 +26,7 @@ pserve -v development.ini
 ```bash
 python testutils.py
 python testutils.py tests.unit.model.statement.set_settings.tests
-python testutils.py tests.unit.model.statement.set_settings.tests.TestModel_statement_set_settings.test_simple
+python testutils.py tests.unit.model.statement.set_settings.tests.TestModel__statement_set_settings.test_simple
 ```
 
 ### Фронтенд
