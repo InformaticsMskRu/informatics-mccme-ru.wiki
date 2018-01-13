@@ -23,4 +23,6 @@ invokers2.informatics.msk.ru : 62.138.0.211
 - 10.239.2.6: ej-compile
 
 Старый бекапный сервер: 85.25.93.96
+
+Новый бекапный сервер: 85.25.235.156 (puck628.startdedicated.com)
 ```
