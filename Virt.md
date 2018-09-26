@@ -10,3 +10,7 @@ for a in 2 3 4; do virsh destroy vm-01-0$a; sleep 1; virsh create /root/1-$a.xml
 
 2-й сервер
 for a in 2 3 4 5 6; do virsh destroy vm-02-0$a; sleep 1; virsh create /root/2-$a.xml; done
+
+чеклист
+- Проверить свободное место
+- /etc/httpd/conf.modules.d/00-mpm.conf закомментил последнюю строчку и раскомментил первую
